@@ -1,1 +1,4 @@
-Welcome to the hive-plug-play wiki!
+# Hive Plug & Play Wiki
+
+## API Documentation
+- [[Standard Endpoints|Standard-Endpoints]]
