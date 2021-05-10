@@ -60,6 +60,19 @@ Example response:
 
 *Retrieves all custom_json ops within a specified block number*
 
+Example payload:
+
+```
+{
+    "jsonrpc": "2.0",
+    "method": "plug_play_api.get_ops_by_block",
+    "params": {"block_num": 53656057},
+    "id": 1
+}
+```
+
+Example response:
+
 ```
 {
     "jsonrpc": "2.0",
