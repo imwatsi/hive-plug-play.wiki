@@ -26,6 +26,8 @@ op_ids=["community","notify"]
 
 - choose a `start_block` and enter it in the config as an integer. You can leave it blank to start from block `1`
 - to filter by `op_id`, enter an array of strings in the config field `op_ids` representing the ones you want to allow
+- to make the node available to the public, set `server_host` to `0.0.0.0`
+- to use HTTPS, set the `ssl_cert` and `ssl_key` fields to link to the respective certificate files on the machine, and finally set the `server_port` to `443`
 
 ## Run
 
