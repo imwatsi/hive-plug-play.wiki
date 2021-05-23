@@ -3,5 +3,5 @@
 ## API Documentation
 - [[Standard Endpoints|Standard-Endpoints]]
 
-## Customization
+## Tutorials
 - [[Run your own node|Run-your-own-node]]
