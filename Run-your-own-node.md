@@ -34,3 +34,5 @@ op_ids=["community","notify"]
 *You can run Hive Plug & Play using this command:*
 
 `hive_plug_play`
+
+If you are running the node's server on port `80` or `443` you will need to run the command above with `sudo` privileges.
